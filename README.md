@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hey! I'm Riya Prasad
+# 👋 How are you dear? Ready to explore!!
 
 ### 🎓 CSE Graduate (2026) | 🤖 AI/ML & Data Science Enthusiast
 
